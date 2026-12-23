@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rmwebsites.github.io/vetsesimbra_test/sitemap.xml
